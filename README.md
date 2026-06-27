@@ -37,54 +37,7 @@ A premium scientific calculator built with React Native (Expo) for Android with 
    - Press **DEG/RAD** to switch angle modes
 5. **View history** by tapping the ⏱ icon
 
-## 🛠️ Technical Stack
 
-- **Framework**: React Native (Expo SDK 54)
-- **Language**: TypeScript
-- **Build Platform**: EAS Build (Expo)
-- **Key Libraries**:
-  - `shared_preferences` — For calculation history persistence
-  - `react-native-web` — For web testing
-- **Math Engine**: Custom shunting-yard parser for expression evaluation
-
-## 📦 Build Info
-
-- **Application ID**: `com.mccloned.calculatorsen`
-- **Version**: 1.0.0 (Build 1)
-- **Target**: Android 11+
-
-## 📝 Project Structure
-calculator-sen/
-
-├── src/
-
-│   ├── screens/
-
-│   │   └── CalculatorScreen.tsx       # Main calculator UI
-
-│   ├── components/
-
-│   │   ├── Display.tsx                # Expression & result display
-
-│   │   ├── CalcButton.tsx             # Button component
-
-│   │   ├── Keypad.tsx                 # Button grid layout
-
-│   │   ├── InputModal.tsx             # nPr, nCr, Stats input
-
-│   │   └── MatrixModal.tsx            # Matrix operations UI
-
-│   ├── mathEngine.ts                  # Math evaluation & operations
-
-│   ├── keyLayouts.ts                  # Button definitions
-
-│   └── theme.ts                       # Design system & colors
-
-├── App.tsx                            # App entry point
-
-├── pubspec.yaml                       # Dependencies
-
-└── README.md                          # This file
 
 ## 🎓 Submission Details
 
